@@ -14,10 +14,15 @@ Mapeamento de materiais didáticos, pessoas e grupos de pesquisa
 - Materiais
 
 - Categorização por etapa do ensino
+
 -- Educação infantil
+
 -- Ensino Fundamental I (1o. a 5o. anos)
+
 -- Ensino Fundamental II (6o. a 9. anos)
+
 -- Ensino Médio
+
 (Dentro desta categorização, talvez categorizar por série de ensino)
 
 - Categorização por modalidade de ensino
